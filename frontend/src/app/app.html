@@ -1,0 +1,30 @@
+<div class="login-container">
+  <div class="login-box">
+    <h1>Sistema de Login</h1>
+    <p>Entre com suas credenciais</p>
+
+    <form (ngSubmit)="login()">
+      <label>Usuário</label>
+      <input
+        type="text"
+        name="username"
+        [(ngModel)]="username"
+        placeholder="Digite seu usuário"
+        required
+      />
+
+      <label>Senha</label>
+      <input
+        type="password"
+        name="password"
+        [(ngModel)]="password"
+        placeholder="Digite sua senha"
+        required
+      />
+
+      <button type="submit">Entrar</button>
+    </form>
+
+    <p>{{ message }}</p>
+  </div>
+</div>
